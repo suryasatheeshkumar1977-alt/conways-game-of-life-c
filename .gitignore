@@ -1,0 +1,10 @@
+# Compiled executable
+game_of_life
+game_of_life.exe
+*.o
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

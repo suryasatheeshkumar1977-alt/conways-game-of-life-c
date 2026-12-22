@@ -1,0 +1,38 @@
+CONWAY'S GAME OF LIFE
+Enter number of generations: 
+Legend: O = alive, . = dead
+
+Generation 0
+. . . . . 
+. . O . . 
+. . . O . 
+. O O O . 
+. . . . . 
+
+Generation 1
+. . . . . 
+. . . . . 
+. O . O . 
+. . O O . 
+. . O . . 
+
+Generation 2
+. . . . . 
+. . . . . 
+. . . O . 
+. O . O . 
+. . O O . 
+
+Generation 3
+. . . . . 
+. . . . . 
+. . O . . 
+. . . O O 
+. . O O . 
+
+Generation 4
+. . . . . 
+. . . . . 
+. . . O . 
+. . . . O 
+. . O O O 
